@@ -45,4 +45,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   gameArea: {fileID: 0}
-  basketPref: {fileID: 2895732739761151169, guid: a0a38154a76d55b4390444349ec61e64, type: 3}
+  basketPref: {fileID: 4809641328752654681, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
+  speed: 0

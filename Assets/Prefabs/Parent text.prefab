@@ -193,7 +193,7 @@ GameObject:
   - component: {fileID: 1824802353865714536}
   - component: {fileID: 2105777218458604525}
   m_Layer: 0
-  m_Name: Tak text
+  m_Name: Parent text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
