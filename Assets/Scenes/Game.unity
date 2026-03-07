@@ -1768,6 +1768,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1808684767}
     - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
+      propertyPath: maxTime
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
       propertyPath: wordSpawner
       value: 
       objectReference: {fileID: 1619738406}
