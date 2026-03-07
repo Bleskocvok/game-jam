@@ -8,9 +8,21 @@ public class BasketController : MonoBehaviour
 
     [SerializeField] private GameObject kissPrefab;
     [SerializeField] private ParticleSystem heartEffect;
+    [SerializeField] private float turningSpeed = 5f;
+
+    private Rigidbody2D rb;
+    private float horizontalInput;
+
+    [Header("Physics Tuning")]
+    public float acceleration = 50f;
+    public float maxSpeed = 10f;
     public void ReSet()
     {
         transform.position = new Vector3(-0.41f, -2.4f, 0f);
+    }
+    private void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
     }
 
     void UpdateControls()
@@ -24,10 +36,16 @@ public class BasketController : MonoBehaviour
         if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
         {
             transform.position += pos.x < 0.0 ? Vector3.zero : Vector3.left * currentSpeed;
+            transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, 10f), Time.deltaTime * turningSpeed);
         }
         else if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
         {
             transform.position += 1.0 < pos.x ? Vector3.zero : Vector3.right * currentSpeed;
+            transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, -10f), Time.deltaTime * turningSpeed);
+        }
+        else
+        {
+            transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.identity, Time.deltaTime * turningSpeed);
         }
         if (Input.GetKey(KeyCode.Space) && collectedKiss)
         {
@@ -47,7 +65,25 @@ public class BasketController : MonoBehaviour
 
     void Update()
     {
-        UpdateControls();
+        horizontalInput = Input.GetAxisRaw("Horizontal");
+        //UpdateControls();
+
+    }
+    void FixedUpdate()
+    {
+        ApplyMovement();
+    }
+
+    void ApplyMovement()
+    {        
+        if (Mathf.Abs(horizontalInput) > 0.1f)
+        {
+            rb.AddForce(new Vector2(horizontalInput * acceleration, 0));
+        }
+        if (rb.linearVelocity.magnitude > maxSpeed)
+        {
+            rb.linearVelocity = Vector2.ClampMagnitude(rb.linearVelocity, maxSpeed);
+        }
     }
 
     void CollectWord(GameObject obj)
