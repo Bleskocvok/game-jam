@@ -19,6 +19,7 @@ public class Score : MonoBehaviour
     public void Add(int add)
     {
         value += add;
+        UpdateText();
     }
 
     private void UpdateText()
