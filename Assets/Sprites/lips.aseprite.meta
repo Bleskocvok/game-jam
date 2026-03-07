@@ -72,7 +72,7 @@ ScriptedImporter:
     textureFormatSet: 0
     applyGammaDecoding: 0
   previousAsepriteImporterSettings:
-    fileImportMode: 0
+    fileImportMode: 1
     importHiddenLayers: 0
     layerImportMode: 1
     defaultPivotSpace: 0
@@ -87,7 +87,7 @@ ScriptedImporter:
     generateIndividualEvents: 1
     generateSpriteAtlas: 1
   asepriteImporterSettings:
-    fileImportMode: 0
+    fileImportMode: 1
     importHiddenLayers: 0
     layerImportMode: 1
     defaultPivotSpace: 0
@@ -102,7 +102,7 @@ ScriptedImporter:
     generateIndividualEvents: 1
     generateSpriteAtlas: 1
   importFileNodeState: 1
-  platformSettingsDirtyTick: 639085143101159550
+  platformSettingsDirtyTick: 639085233974319197
   textureAssetName: 
   singleSpriteImportData:
   - name: 
@@ -139,7 +139,7 @@ ScriptedImporter:
       y: 4
       width: 42
       height: 28
-    spriteID: d9a339aa1913647fc95e87d05c469d5b
+    spriteID: ab7d865f2f5887c49964c3a753af5514
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -162,7 +162,7 @@ ScriptedImporter:
       y: 4
       width: 42
       height: 28
-    spriteID: ee27c67b4d9db4d6388e3e8c2a7a77cc
+    spriteID: 744b8b4535b5d6047b32f318b7e55dc6
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -171,6 +171,27 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 4}
+  - name: Layer 7
+    originalName: 
+    pivot: {x: 0.9411765, y: 1}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 40
+      width: 34
+      height: 22
+    spriteID: d001affa560cfc64ba899e3a862d19b2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 40}
   asepriteLayers:
   - layerIndex: 0
     uuid:
@@ -192,7 +213,7 @@ ScriptedImporter:
         y: 2
         width: 42
         height: 28
-      spriteId: 40cd565d1b13843689a9fda48274cd3a
+      spriteId: ab7d865f2f5887c49964c3a753af5514
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
