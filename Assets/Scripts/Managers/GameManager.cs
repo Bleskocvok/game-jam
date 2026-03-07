@@ -14,8 +14,7 @@ public class GameManager : MonoBehaviour
     public BasketController basketController;
 
     [Header("Prefabs")]
-    public GameObject basketPref;
-    [SerializeField] private ScoreSync finalScoreDisplay;
+    public GameObject basketPref;    
 
     [Header("Tuning")]
     public float speed;
@@ -58,10 +57,6 @@ public class GameManager : MonoBehaviour
         gameState = GameState.Paused; 
 
         endGamePopUp.SetActive(true);
-        if (finalScoreDisplay != null)
-        {
-            finalScoreDisplay.UpdateFinalScore();
-        }
         wordSpawner.ReSet();
     }
 
