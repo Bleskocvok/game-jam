@@ -110,9 +110,11 @@ public class BasketController : MonoBehaviour
 
             if (heartEffect != null)
             {
-                heartEffect.transform.position = other.transform.position;
-                heartEffect.transform.position += new Vector3(0f, -2f, 0f);
-                heartEffect.Play();
+                Vector3 spawnPosition = other.transform.position + new Vector3(0f, -2f, 0f);
+
+                ParticleSystem effect = Instantiate(heartEffect, spawnPosition, Quaternion.identity);
+                effect.Play();
+                Destroy(effect.gameObject, effect.main.duration + effect.main.startLifetime.constantMax);
             }
             Destroy(other.gameObject);
         }

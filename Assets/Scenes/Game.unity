@@ -346,7 +346,7 @@ PrefabInstance:
     - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       propertyPath: heartEffect
       value: 
-      objectReference: {fileID: 1479602842}
+      objectReference: {fileID: 1123572212505912222, guid: 9487544f624079648b332f65604809df, type: 3}
     - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       propertyPath: acceleration
       value: 15
@@ -397,10 +397,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 1342807470472142991, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1479602843}
+    m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4809641328752654681, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       insertIndex: -1
@@ -533,7 +530,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -707,77 +704,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3556662568963134605, guid: 63b6c7fdad5bb46d19f2f8b9cbab4d36, type: 3}
   m_PrefabInstance: {fileID: 4242472316627678425}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &1479602841
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1506911106}
-    m_Modifications:
-    - target: {fileID: 367244137786967938, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_Name
-      value: HeartsParticles
-      objectReference: {fileID: 0}
-    - target: {fileID: 1123572212505912222, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: playOnAwake
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 9487544f624079648b332f65604809df, type: 3}
---- !u!198 &1479602842 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 1123572212505912222, guid: 9487544f624079648b332f65604809df, type: 3}
-  m_PrefabInstance: {fileID: 1479602841}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &1479602843 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4943209361321978344, guid: 9487544f624079648b332f65604809df, type: 3}
-  m_PrefabInstance: {fileID: 1479602841}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1506911104 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
@@ -789,11 +715,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d8650d847a2763d48961ad73fe94d251, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasketController
---- !u!4 &1506911106 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1342807470472142991, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
-  m_PrefabInstance: {fileID: 569618646}
-  m_PrefabAsset: {fileID: 0}
 --- !u!50 &1506911107
 Rigidbody2D:
   serializedVersion: 5
@@ -873,6 +794,10 @@ PrefabInstance:
       propertyPath: container
       value: 
       objectReference: {fileID: 1510091597}
+    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
+      propertyPath: spawnRate
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: 'spawnList.Array.data[0]'
       value: 
@@ -1747,7 +1672,7 @@ PrefabInstance:
       objectReference: {fileID: 1808684767}
     - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
       propertyPath: maxTime
-      value: 5
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
       propertyPath: wordSpawner
