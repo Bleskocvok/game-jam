@@ -8,11 +8,16 @@ public class Highlight : MonoBehaviour
     private CollectedWords collectedWords;
 
     public Word word;
-
-    void Start()
+    private void Awake()
     {
-        text = GetComponent<TextMeshProUGUI>();
-        collectedWords = FindFirstObjectByType<CollectedWords>();
+        if (text == null)
+        {
+            text = GetComponent<TextMeshProUGUI>();
+        }
+        if (collectedWords == null)
+        {
+            collectedWords = GetComponentInParent<CollectedWords>();
+        }
     }
 
     // Update is called once per frame
@@ -22,7 +27,14 @@ public class Highlight : MonoBehaviour
     }
     public void MarkNext()
     {
-        text.color = collectedWords.nextColor;
+        if (text != null && collectedWords != null)
+        {
+            text.color = collectedWords.nextColor;
+        }
+        else
+        {
+            Debug.LogError($"Highlight on {gameObject.name} is missing Text or CollectedWords ref!");
+        }
     }
 
     public void MarkDone()

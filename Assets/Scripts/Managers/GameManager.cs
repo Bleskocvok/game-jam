@@ -37,6 +37,8 @@ public class GameManager : MonoBehaviour
 
         var combo = FindFirstObjectByType<Combo>();
         combo.Reset();
+        var wordcombo= FindFirstObjectByType<CollectedWords>();
+        wordcombo.Reset();
     }
 
     private void Awake()
