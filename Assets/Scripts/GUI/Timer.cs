@@ -5,19 +5,20 @@ using UnityEngine.UI;
 
 public class Timer : MonoBehaviour
 {
-    private TextMeshProUGUI timerText;
+    public TextMeshProUGUI timerText;
+    public Image timerImage;
 
     private int value;
 
-    void Awake()
+   /* void Awake()
     {
         timerText = GetComponent<TextMeshProUGUI>();
-    }
+    }*/
 
     public void ResetTimer()
     {
         value = GameManager.Instance.maxTime;
-        UpdateText();
+        UpdateTextAndImage();
 
         StartCountdown();
     }
@@ -41,11 +42,12 @@ public class Timer : MonoBehaviour
     public void ChangeTime(int amount)
     {
         value += amount;
-        UpdateText();
+        UpdateTextAndImage();
     }
 
-    private void UpdateText()
+    private void UpdateTextAndImage()
     {
         timerText.text = value + "";
+        timerImage.fillAmount = value * 1.0f / GameManager.Instance.maxTime; 
     }
 }

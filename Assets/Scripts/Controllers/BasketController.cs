@@ -54,6 +54,7 @@ public class BasketController : MonoBehaviour
     {
         var word = obj.GetComponent<wordController>();
         var collected = FindFirstObjectByType<CollectedWords>();
+
         collected.Collect(word.word);
     }
 
