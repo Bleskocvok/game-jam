@@ -2,23 +2,64 @@ using UnityEngine;
 
 public class BasketController : MonoBehaviour
 {
+    private bool collectedKiss = false;
+
+    public float speed = 10;
+
+    [SerializeField] private GameObject kissPrefab;
+
     public void Initialize()
     {
         
     }
 
+    void UpdateControls()
+    {
+        Vector3 pos = Camera.main.WorldToViewportPoint(transform.position);
+
+        var currentSpeed = speed * Time.deltaTime;
+
+        if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
+        {
+            transform.position += pos.x < 0.0 ? Vector3.zero : Vector3.left * currentSpeed;
+        }
+        else if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
+        {
+            transform.position += 1.0 < pos.x ? Vector3.zero : Vector3.right * currentSpeed;
+        }
+        if (Input.GetKey(KeyCode.Space))
+        {
+            shootKiss();
+            collectedKiss = false;
+        }
+
+        // else if (Input.GetKey(KeyCode.W))
+        // {
+        //     transform.position += 1.0 < pos.y ? Vector3.zero : Vector3.up * currentSpeed;
+        // }
+        // else if (Input.GetKey(KeyCode.S))
+        // {
+        //     transform.position += pos.y < 0.0 ? Vector3.zero : Vector3.down * currentSpeed;
+        // }
+    }
+
     void Update()
     {
-        
+        UpdateControls();
     }
 
     void OnCollisionEnter2D(Collision2D other)
     {
-        Debug.Log(other.gameObject.name);
-    }
+        if(other.gameObject.tag == "Kiss")
+        {
+            collectedKiss = true;
+            Debug.Log("collected kiss");
+        }
+        Debug.Log("collided from basket regular enter");
 
-    void OnTriggerEnter2D(Collider2D other)
+    }
+    void shootKiss()
     {
-        Debug.Log(other.gameObject.name);
+        Instantiate(kissPrefab, transform.position, Quaternion.identity);
     }
 }

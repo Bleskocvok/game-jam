@@ -9,6 +9,9 @@ public class wordSpawnerScript : MonoBehaviour
     [SerializeField] private float xMinRange;
     [SerializeField] private float xMaxRange;
 
+    [SerializeField] private GameObject kissPrefab;
+    [SerializeField] private GameObject facePrefab;
+    [SerializeField] private float minDistaceToSpawn = 1.5f;
     private float timer;
     void Start()
     {
@@ -36,5 +39,18 @@ public class wordSpawnerScript : MonoBehaviour
         Instantiate(spawnList[Random.Range(0, spawnList.Length)],
         new Vector2(Random.Range(xMinRange, xMaxRange), 5.0f),
         Quaternion.identity);
+    }
+
+    void SpawnKissAndFace()
+    {
+        float spawnPosXcoord = Random.Range(xMinRange, xMaxRange);
+        Instantiate(facePrefab, new Vector2(spawnPosXcoord, 5.0f), Quaternion.identity);
+        float faceX = spawnPosXcoord;
+        float kissX;
+        do
+        {
+            kissX = Random.Range(xMinRange, xMaxRange);
+        } while (Mathf.Abs(kissX - faceX) < minDistaceToSpawn);
+        Instantiate(kissPrefab, new Vector2(kissX, 5.0f), Quaternion.identity);
     }
 }
