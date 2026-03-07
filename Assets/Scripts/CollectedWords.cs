@@ -49,14 +49,21 @@ public class CollectedWords : MonoBehaviour
 
         bool ok = order[current.Count] == word;
 
-        Debug.Log(word);
+        var score = FindFirstObjectByType<Score>();
+        var combo = FindFirstObjectByType<Combo>();
 
         if (!ok)
         {
+            score.Add(1);
+            combo.Reset();
             Reset();
-            Debug.Log("reset");
             return;
         }
+
+        if (current.Count == order.Length - 1)
+            combo.Add(1);
+
+        score.Add(combo.Value());
 
         var list = HighlightsOfChildren();
         for (int i = 0; i < current.Count + 1; i++)

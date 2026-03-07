@@ -35,6 +35,9 @@ public class GameManager : MonoBehaviour
         timer.ResetTimer();
         endGamePopUp.SetActive(false);
         basketController.ReSet();
+
+        var combo = FindFirstObjectByType<Combo>();
+        combo.Reset();
     }
 
     private void Awake()
