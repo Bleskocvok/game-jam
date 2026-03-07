@@ -48,6 +48,11 @@ public class BasketController : MonoBehaviour
         UpdateControls();
     }
 
+    void CollectWord(GameObject obj)
+    {
+        var word = obj.GetComponent<wordController>();
+    }
+
     void OnCollisionEnter2D(Collision2D other)
     {
         if(other.gameObject.tag == "Kiss")
@@ -55,8 +60,10 @@ public class BasketController : MonoBehaviour
             collectedKiss = true;
             Debug.Log("collected kiss");
         }
-        Debug.Log("collided from basket regular enter");
-
+        if (other.gameObject.tag == "Word")
+        {
+            CollectWord(other.gameObject);
+        }
     }
     void shootKiss()
     {
