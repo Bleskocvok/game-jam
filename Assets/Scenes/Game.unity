@@ -405,6 +405,14 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
+      propertyPath: maxX
+      value: 6.07
+      objectReference: {fileID: 0}
+    - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
+      propertyPath: minX
+      value: -5.61
+      objectReference: {fileID: 0}
+    - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       propertyPath: heartEffect
       value: 
       objectReference: {fileID: 1123572212505912222, guid: 9487544f624079648b332f65604809df, type: 3}
@@ -481,6 +489,8 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4809641328752654681, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1506911107}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
 --- !u!1 &859150364
 GameObject:
@@ -883,7 +893,7 @@ PrefabInstance:
       objectReference: {fileID: 1510091597}
     - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: spawnRate
-      value: 1
+      value: 0.6
       objectReference: {fileID: 0}
     - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: 'spawnList.Array.data[0]'
