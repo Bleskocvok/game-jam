@@ -48,6 +48,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2105777218458604525, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
+      propertyPath: soundEffects.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2105777218458604525, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
+      propertyPath: 'soundEffects.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: e4671e97942e2c846899c2fb444a8f49, type: 3}
+    - target: {fileID: 2105777218458604525, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
+      propertyPath: 'soundEffects.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 83440ac4bb5e90646b2df17b6455878a, type: 3}
+    - target: {fileID: 2105777218458604525, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
+      propertyPath: 'soundEffects.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 13ed4af993c887449bac23fd8938798b, type: 3}
     - target: {fileID: 5580778943445505820, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
       propertyPath: m_text
       value: 'tak '
