@@ -67,7 +67,13 @@ public class BasketController : MonoBehaviour
         }
         if (other.gameObject.CompareTag("Word"))
         {
-            CollectWord(other.gameObject);            
+            CollectWord(other.gameObject);
+            var score = FindFirstObjectByType<Score>().Value();
+            wordController wcont = other.gameObject.GetComponent<wordController>();
+            int maxLengthSound = wcont.soundEffects.Length;
+            int clipNo = score < maxLengthSound ? score : maxLengthSound - 1; 
+            //AudioManager.Instance.PlayOneShotAudioClip(wcont.soundEffects[clipNo]);
+
             if (heartEffect != null)
             {                
                 heartEffect.Play();

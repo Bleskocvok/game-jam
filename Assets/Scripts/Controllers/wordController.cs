@@ -11,6 +11,8 @@ public class wordController : MonoBehaviour
     public float destroyYLimit = -6;
     private float bottomScreenY;
 
+    public AudioClip[] soundEffects;
+
     public Word word;
 
     void Start()
