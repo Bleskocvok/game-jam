@@ -14,8 +14,7 @@ public class GameManager : MonoBehaviour
     public BasketController basketController;
 
     [Header("Prefabs")]
-    public GameObject basketPref;
-    
+    public GameObject basketPref;    
 
     [Header("Tuning")]
     public float speed;
@@ -35,6 +34,9 @@ public class GameManager : MonoBehaviour
         timer.ResetTimer();
         endGamePopUp.SetActive(false);
         basketController.ReSet();
+
+        var combo = FindFirstObjectByType<Combo>();
+        combo.Reset();
     }
 
     private void Awake()

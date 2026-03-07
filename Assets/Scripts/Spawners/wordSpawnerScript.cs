@@ -16,7 +16,7 @@ public class wordSpawnerScript : MonoBehaviour
 
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
@@ -34,11 +34,10 @@ public class wordSpawnerScript : MonoBehaviour
     {
         if (spawnList.Length == 0) return;
         int randomIndex = Random.Range(0, spawnList.Length);
-        float spawnPosXcoord= Random.Range(xMinRange,xMaxRange);        
-      
+        float spawnPosXcoord= Random.Range(xMinRange,xMaxRange);
+
         Utility.Instance.CreateObject(spawnList[Random.Range(0, spawnList.Length)],
             transform, new Vector2(Random.Range(xMinRange, xMaxRange), 5.0f));
-
     }
 
     void SpawnKissAndFace()

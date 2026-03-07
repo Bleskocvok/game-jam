@@ -26,7 +26,7 @@ public class wordController : MonoBehaviour
 
     void Update()
     {
-        transform.Translate(Vector2.down * speed * Time.deltaTime);
+        // transform.Translate(Vector2.down * speed * Time.deltaTime);
         if (transform.position.y < destroyYLimit)
         {
             Destroy(gameObject);

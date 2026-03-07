@@ -10,7 +10,7 @@ public class CollectedWords : MonoBehaviour
     public Color inactiveColor;
 
     public Word[] order;
-    private List<Word> current = new List<Word>();
+    public List<Word> current = new List<Word>();
 
     void Start()
     {
@@ -49,25 +49,38 @@ public class CollectedWords : MonoBehaviour
 
         bool ok = order[current.Count] == word;
 
+        var score = FindFirstObjectByType<Score>();
+        var combo = FindFirstObjectByType<Combo>();
+
         if (!ok)
         {
+            score.Add(1);
+            combo.Reset();
             Reset();
             return;
         }
 
-        current.Add(word);
+        if (current.Count == order.Length - 1)
+            combo.Add(1);
+
+        score.Add(combo.Value());
 
         var list = HighlightsOfChildren();
-        for (int i = 0; i < current.Count - 1; i++)
+        for (int i = 0; i < current.Count + 1; i++)
         {
             list[i].MarkDone();
+        }        
+
+        if (current.Count + 1 < list.Count)
+        {
+            list[current.Count + 1].MarkNext();
         }
 
-        list[current.Count - 1].MarkNext();
-
-        for (int i = current.Count; i < list.Count; i++)
+        for (int i = current.Count + 2; i < list.Count; i++)
         {
             list[i].MarkInactive();
         }
+
+        current.Add(word);
     }
 }
