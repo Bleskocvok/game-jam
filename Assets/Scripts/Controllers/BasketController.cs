@@ -106,14 +106,14 @@ public class BasketController : MonoBehaviour
             Debug.Log("collected kiss");
         }
         if (other.gameObject.CompareTag("Word"))
-        {
-           CollectWord(other.gameObject);
-
-            var score = FindFirstObjectByType<Score>().Value();
+        {            
+            var combo = FindFirstObjectByType<Combo>().Value();
             wordController wcont = other.gameObject.GetComponent<wordController>();
             int maxLengthSound = wcont.soundEffects.Length;
-            int clipNo = score < maxLengthSound ? score : maxLengthSound - 1; 
-            AudioManager.Instance.PlayOneShotAudioClip(wcont.soundEffects[clipNo]);
+            int clipNo = combo < maxLengthSound ? combo : maxLengthSound; 
+            AudioManager.Instance.PlayOneShotAudioClip(wcont.soundEffects[clipNo - 1]);
+
+            CollectWord(other.gameObject);
 
             if (heartEffect != null)
             {

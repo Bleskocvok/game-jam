@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class Combo : MonoBehaviour
 {
+    public AudioClip[] comboLostSounds;
     private int value = 1;
     private TextMeshProUGUI text;
 
@@ -15,6 +16,9 @@ public class Combo : MonoBehaviour
 
     public void Reset()
     {
+        if (value > 1)
+            AudioManager.Instance.PlayOneShotAudioClip(comboLostSounds[Random.Range(0, comboLostSounds.Length)]);
+
         value = 1;
     }
 
