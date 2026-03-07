@@ -8,7 +8,7 @@ public class BasketController : MonoBehaviour
 
     [SerializeField] private GameObject kissPrefab;
     [SerializeField] private ParticleSystem heartEffect;
-    [SerializeField] private float turningSpeed = 5f;
+    //[SerializeField] private float turningSpeed = 5f;
 
     private Rigidbody2D rb;
     private float horizontalInput;
@@ -36,16 +36,16 @@ public class BasketController : MonoBehaviour
         if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
         {
             transform.position += pos.x < 0.0 ? Vector3.zero : Vector3.left * currentSpeed;
-            transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, 10f), Time.deltaTime * turningSpeed);
+            //transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, 10f), Time.deltaTime * turningSpeed);
         }
         else if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
         {
             transform.position += 1.0 < pos.x ? Vector3.zero : Vector3.right * currentSpeed;
-            transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, -10f), Time.deltaTime * turningSpeed);
+            //transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, -10f), Time.deltaTime * turningSpeed);
         }
         else
         {
-            transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.identity, Time.deltaTime * turningSpeed);
+            //transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.identity, Time.deltaTime * turningSpeed);
         }
         if (Input.GetKey(KeyCode.Space) && collectedKiss)
         {
