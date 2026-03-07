@@ -59,15 +59,15 @@ PrefabInstance:
     - target: {fileID: 2105777218458604525, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
       propertyPath: 'soundEffects.Array.data[0]'
       value: 
-      objectReference: {fileID: 8300000, guid: 9df57eac040494a489d094af3e85bfc7, type: 3}
+      objectReference: {fileID: 8300000, guid: b88bdfa92b3bc7842a9d7444e35980a0, type: 3}
     - target: {fileID: 2105777218458604525, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
       propertyPath: 'soundEffects.Array.data[1]'
       value: 
-      objectReference: {fileID: 8300000, guid: 0bbfad14a6c933545a24df758a214e5e, type: 3}
+      objectReference: {fileID: 8300000, guid: 668717baad108f241b58709993d6ab33, type: 3}
     - target: {fileID: 2105777218458604525, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
       propertyPath: 'soundEffects.Array.data[2]'
       value: 
-      objectReference: {fileID: 8300000, guid: 732b546af54eecd4b9783c2a8ac9d19a, type: 3}
+      objectReference: {fileID: 8300000, guid: 11bc8cc0348b41a45b8596fffc9b76b3, type: 3}
     - target: {fileID: 5902851300033514243, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
       propertyPath: m_Name
       value: ne text
