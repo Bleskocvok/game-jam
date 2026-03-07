@@ -27,7 +27,7 @@ public class BasketController : MonoBehaviour
         {
             transform.position += 1.0 < pos.x ? Vector3.zero : Vector3.right * currentSpeed;
         }
-        if (Input.GetKey(KeyCode.Space))
+        if (Input.GetKey(KeyCode.Space) && collectedKiss)
         {
             shootKiss();
             collectedKiss = false;
