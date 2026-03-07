@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3071863260434693376}
   - component: {fileID: 3594086636964281482}
+  - component: {fileID: 421125147417619235}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -45,5 +46,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   gameArea: {fileID: 0}
+  timer: {fileID: 0}
+  endGamePopUp: {fileID: 0}
   basketPref: {fileID: 4809641328752654681, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
-  speed: 0
+  speed: 10
+  maxTime: 4
+--- !u!114 &421125147417619235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7642597976869937725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f0193a4a28bd39f5a9c97a468f9248f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuScript

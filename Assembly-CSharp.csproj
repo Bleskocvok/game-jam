@@ -66,8 +66,10 @@
     <Compile Include="Assets\Scripts\Utlis\Utility.cs" />
     <Compile Include="Assets\Scripts\GUI\AView.cs" />
     <Compile Include="Assets\Scripts\Spawners\wordSpawnerScript.cs" />
+    <Compile Include="Assets\Scripts\GUI\MenuScript.cs" />
     <Compile Include="Assets\Scripts\Managers\UIManager.cs" />
-    <Compile Include="Assets\Scripts\MenuScript.cs" />
+    <Compile Include="Assets\Scripts\GUI\Score.cs" />
+    <Compile Include="Assets\Scripts\GUI\Timer.cs" />
     <Compile Include="Assets\Scripts\Controllers\BasketController.cs" />
   </ItemGroup>
   <ItemGroup>
