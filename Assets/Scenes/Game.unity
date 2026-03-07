@@ -264,6 +264,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
+      propertyPath: kissPrefab
+      value: 
+      objectReference: {fileID: 519831328459804220, guid: ee630c82f1db8de4a9d7367a8059caa2, type: 3}
     - target: {fileID: 1342807470472142991, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.41
