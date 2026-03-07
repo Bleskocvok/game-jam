@@ -30,6 +30,7 @@ public class BasketController : MonoBehaviour
         if (Input.GetKey(KeyCode.Space))
         {
             shootKiss();
+            collectedKiss = false;
         }
 
         // else if (Input.GetKey(KeyCode.W))
