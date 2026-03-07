@@ -13,12 +13,8 @@ public class GameManager : MonoBehaviour
 
     private BasketController basket;
 
-    private int currentScore;
-
     public void Start()
     {
-        currentScore = 0;
-
         basket = Utility.Instance.CreateObject(basketPref, gameArea,
             new Vector3(0f, -0f, 0f)).GetComponent<BasketController>();
     }

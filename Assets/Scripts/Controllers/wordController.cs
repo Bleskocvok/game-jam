@@ -1,10 +1,18 @@
 using UnityEngine;
 
+public enum Word
+{
+    TAK, BOJUJ, NE
+};
+
 public class wordController : MonoBehaviour
 {
     public float speed = 5f;
     public float destroyYLimit = -6;
     private float bottomScreenY;
+
+    public Word word;
+
     void Start()
     {
         // Calculate the bottom of the screen in World Units
@@ -24,12 +32,13 @@ public class wordController : MonoBehaviour
     }
 
     void Update()
-    {        
-
+    {
         transform.Translate(Vector2.down * speed * Time.deltaTime);
         if (transform.position.y < destroyYLimit)
         {
             Destroy(gameObject);
         }
     }
+
+    public Word getWord() { return word; }
 }

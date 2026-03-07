@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.UIElements.Experimental;
 
 public class Score : MonoBehaviour
 {
@@ -12,6 +13,8 @@ public class Score : MonoBehaviour
         text = GetComponent<TextMeshProUGUI>();
         UpdateText();
     }
+
+    public int Value() => value;
 
     public void Add(int add)
     {
