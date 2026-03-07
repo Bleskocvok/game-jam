@@ -13,6 +13,7 @@ public class wordSpawnerScript : MonoBehaviour
     [SerializeField] private GameObject facePrefab;
     [SerializeField] private float minDistaceToSpawn = 1.5f;
     private float timer;
+
     void Start()
     {
         
@@ -21,10 +22,8 @@ public class wordSpawnerScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
-
         timer += Time.deltaTime;
-        if (timer >= spawnRate)
+        if (timer >= spawnRate && GameManager.Instance.IsPlaying())
         {
             SpawnRandomObject();
             timer = 0;
@@ -36,9 +35,10 @@ public class wordSpawnerScript : MonoBehaviour
         if (spawnList.Length == 0) return;
         int randomIndex = Random.Range(0, spawnList.Length);
         float spawnPosXcoord= Random.Range(xMinRange,xMaxRange);        
-        Instantiate(spawnList[Random.Range(0, spawnList.Length)],
-        new Vector2(Random.Range(xMinRange, xMaxRange), 5.0f),
-        Quaternion.identity);
+      
+        Utility.Instance.CreateObject(spawnList[Random.Range(0, spawnList.Length)],
+            transform, new Vector2(Random.Range(xMinRange, xMaxRange), 5.0f));
+
     }
 
     void SpawnKissAndFace()
@@ -52,5 +52,13 @@ public class wordSpawnerScript : MonoBehaviour
             kissX = Random.Range(xMinRange, xMaxRange);
         } while (Mathf.Abs(kissX - faceX) < minDistaceToSpawn);
         Instantiate(kissPrefab, new Vector2(kissX, 5.0f), Quaternion.identity);
+    }
+
+    public void ReSet()
+    {
+        foreach (Transform child in this.gameObject.transform)
+        {
+            Destroy(child.gameObject);
+        }
     }
 }

@@ -8,13 +8,15 @@ public class BasketController : MonoBehaviour
 
     [SerializeField] private GameObject kissPrefab;
 
-    public void Initialize()
+    public void ReSet()
     {
-        
+        transform.position = new Vector3(-0.41f, -2.4f, 0f);
     }
 
     void UpdateControls()
     {
+        if (!GameManager.Instance.IsPlaying())
+            return;
         Vector3 pos = Camera.main.WorldToViewportPoint(transform.position);
 
         var currentSpeed = speed * Time.deltaTime;
