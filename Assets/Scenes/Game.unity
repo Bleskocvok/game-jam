@@ -742,26 +742,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
-      propertyPath: container
-      value: 
-      objectReference: {fileID: 1510091597}
-    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
-      propertyPath: spawnRate
-      value: 0.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
-      propertyPath: xMaxRange
-      value: 6.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
-      propertyPath: xMinRange
-      value: -6.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
-      propertyPath: 'spawnList.Array.data[0]'
-      value: 
-      objectReference: {fileID: 7008276968634906630, guid: c55242c3abe6c4dc6a6ccabb0bc8277a, type: 3}
     - target: {fileID: 8766037720174642382, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: m_Name
       value: wordSpawner
@@ -771,11 +751,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
---- !u!4 &1510091597 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 938753256542655986, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
-  m_PrefabInstance: {fileID: 1510091596}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1523391645
 GameObject:
   m_ObjectHideFlags: 0
@@ -1767,10 +1742,6 @@ PrefabInstance:
       propertyPath: timer
       value: 
       objectReference: {fileID: 1808684767}
-    - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
-      propertyPath: maxTime
-      value: 40
-      objectReference: {fileID: 0}
     - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
       propertyPath: wordSpawner
       value: 

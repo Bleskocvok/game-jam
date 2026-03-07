@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class BasketController : MonoBehaviour
 {
-    private bool collectedKiss = false;
+    private bool collectedKissy = false;
 
     [SerializeField] private GameObject kissPrefab;
     [SerializeField] private ParticleSystem heartEffect;
@@ -24,6 +24,8 @@ public class BasketController : MonoBehaviour
     private int direction = 0;
 
     private float acceleratedSpeed = 0;
+
+    private GameObject kissyGuy;
 
     public void ReSet()
     {
@@ -56,6 +58,11 @@ public class BasketController : MonoBehaviour
         {
             sign++;
         }
+        if (collectedKissy && Input.GetKey(KeyCode.Space))
+        {
+            shootKiss();
+            collectedKissy = false;            
+        }
 
         if (direction != sign)
         {
@@ -70,12 +77,6 @@ public class BasketController : MonoBehaviour
         x = Math.Max(x, minX);
         x = Math.Min(x, maxX);
         transform.position = new Vector3(x, transform.position.y, transform.position.z);
-
-        if (Input.GetKey(KeyCode.Space) && collectedKiss)
-        {
-            shootKiss();
-            collectedKiss = false;
-        }
     }
 
     void Update()
@@ -102,8 +103,15 @@ public class BasketController : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Kiss"))
         {
-            collectedKiss = true;
-            Debug.Log("collected kiss");
+            collectedKissy = true;
+            kissyGuy = other.gameObject;
+            kissyGuy.transform.SetParent(transform, true);
+            kissyGuy.GetComponent<Rigidbody2D>().simulated = false;
+        }
+        if (other.gameObject.CompareTag("Face"))
+        {
+            Destroy(other.gameObject);
+            Debug.Log("collected face");
         }
         if (other.gameObject.CompareTag("Word"))
         {            
@@ -133,6 +141,11 @@ public class BasketController : MonoBehaviour
 
     void shootKiss()
     {
-        Instantiate(kissPrefab, transform.position, Quaternion.identity);
+        Utility.Instance.CreateObject(kissPrefab, transform, kissyGuy.transform.localPosition);
+
+        Utility.Instance.DoActionAfter(2f, delegate
+        {
+            Destroy(kissyGuy);
+        });
     }
 }

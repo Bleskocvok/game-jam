@@ -46,6 +46,7 @@ public class Timer : MonoBehaviour
     public void ChangeTime(int amount)
     {
         value += amount;
+        if (value > GameManager.Instance.maxTime) value = GameManager.Instance.maxTime;
         UpdateTextAndImage();
     }
 

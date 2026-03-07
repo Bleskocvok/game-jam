@@ -19,6 +19,7 @@ public class GameManager : MonoBehaviour
     [Header("Tuning")]
     public float speed;
     public int maxTime;
+    public int bonusTime;
 
     public AudioClip[] youLostSounds;
    // private BasketController basket;

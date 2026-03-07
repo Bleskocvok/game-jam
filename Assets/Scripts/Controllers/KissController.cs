@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class KissController : MonoBehaviour
 {
-    [SerializeField] private float speed = 5;
+    [SerializeField] private float speed = 8;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,7 +19,9 @@ public class KissController : MonoBehaviour
     {
         if(other.gameObject.tag == "Face")
         {
-            Debug.Log("Kiss collided with face");
+            GameManager.Instance.timer.ChangeTime(GameManager.Instance.bonusTime);
+            Destroy(other.gameObject);
+            Destroy(gameObject);
         }
     }
 }
