@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     public float speed;
     public int maxTime;
 
+    public AudioClip[] youLostSounds;
    // private BasketController basket;
 
     public void Start()
@@ -56,6 +57,7 @@ public class GameManager : MonoBehaviour
 
     public void StartEndGame()
     {
+        AudioManager.Instance.PlayOneShotAudioClip(youLostSounds[Random.Range(0, youLostSounds.Length)]);
         gameState = GameState.Paused; 
 
         endGamePopUp.SetActive(true);

@@ -52,7 +52,10 @@ MonoBehaviour:
   basketController: {fileID: 0}
   basketPref: {fileID: 4809641328752654681, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
   speed: 10
-  maxTime: 50
+  maxTime: 10
+  youLostSounds:
+  - {fileID: 8300000, guid: 178ea2f122cd73543a94fd47f50eea91, type: 3}
+  - {fileID: 8300000, guid: 3b836d4203567b947a1d37bc033c5ee2, type: 3}
 --- !u!114 &421125147417619235
 MonoBehaviour:
   m_ObjectHideFlags: 0

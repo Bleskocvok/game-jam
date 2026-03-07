@@ -7,6 +7,7 @@ public class Timer : MonoBehaviour
 {
     public TextMeshProUGUI timerText;
     public Image timerImage;
+    public AudioClip timerAudio;
 
     private int value;
 
@@ -33,6 +34,9 @@ public class Timer : MonoBehaviour
         while (value > 0)
         {
             ChangeTime(-1);
+
+            if (value < 5) AudioManager.Instance.PlayInLoop(timerAudio, 5f);
+
             yield return new WaitForSeconds(1f);
         }
 

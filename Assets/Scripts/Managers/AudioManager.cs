@@ -3,7 +3,7 @@ using UnityEngine;
 public class AudioManager : MonoBehaviour
 {
     public AudioSource oneShotSource;
-    public AudioSource ambientSource;
+    public AudioSource loopSource;
 
     public static AudioManager Instance;
 
@@ -22,7 +22,13 @@ public class AudioManager : MonoBehaviour
     {
         oneShotSource.clip = clip;
         oneShotSource.Play();
+    }
 
+    public void PlayInLoop(AudioClip clip, float duration)
+    {
+        loopSource.clip = clip;
+        loopSource.Play();
+        Utility.Instance.DoActionAfter(duration,() => loopSource.Stop());
     }
 
     public void StopSounds()
