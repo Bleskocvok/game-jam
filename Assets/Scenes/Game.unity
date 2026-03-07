@@ -482,12 +482,8 @@ RectTransform:
   - {fileID: 1549902822}
   - {fileID: 1808684766}
   - {fileID: 1339170581}
-<<<<<<< Updated upstream
   - {fileID: 1571479285}
   - {fileID: 1090683061}
-=======
-  - {fileID: 523236783}
->>>>>>> Stashed changes
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
