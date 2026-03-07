@@ -13,9 +13,9 @@ public class MenuScript : MonoBehaviour
 
     public void QuitGame()
     {
-        if (Application.isEditor)
+        /*if (Application.isEditor)
             UnityEditor.EditorApplication.isPlaying = false;
-        else
+        else*/
             Application.Quit(); 
     }
 
