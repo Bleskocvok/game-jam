@@ -50,6 +50,7 @@ MonoBehaviour:
   doneColor: {r: 0, g: 0.9245283, b: 0.045443863, a: 1}
   nextColor: {r: 1, g: 0.7185301, b: 0, a: 1}
   inactiveColor: {r: 0.4716981, g: 0.4716981, b: 0.4716981, a: 1}
+  order: 000000000100000002000000
 --- !u!1001 &999509849585298579
 PrefabInstance:
   m_ObjectHideFlags: 0
