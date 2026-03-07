@@ -2,13 +2,15 @@ using UnityEngine;
 
 public class CollectedWords : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public Color doneColor;
+    public Color nextColor;
+    public Color inactiveColor;
+
     void Start()
     {
         
     }
 
-    // Update is called once per frame
     void Update()
     {
         
@@ -16,6 +18,13 @@ public class CollectedWords : MonoBehaviour
 
     public void Collect(Word word)
     {
-        
+        foreach (Transform child in transform)
+        {
+            GameObject obj = child.gameObject;
+            var highlight = obj.GetComponent<Highlight>();
+
+            if (highlight.word == word)
+                highlight.MarkDone();
+        }
     }
 }

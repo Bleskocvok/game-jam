@@ -53,6 +53,8 @@ public class BasketController : MonoBehaviour
     void CollectWord(GameObject obj)
     {
         var word = obj.GetComponent<wordController>();
+        var collected = FindFirstObjectByType<CollectedWords>();
+        collected.Collect(word.word);
     }
 
     void OnCollisionEnter2D(Collision2D other)
