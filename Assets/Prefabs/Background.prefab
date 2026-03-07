@@ -14,7 +14,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3626916397498700004, guid: 41b6bfaf1faed4e90a7412e3ffb7735f, type: 3}
       propertyPath: m_Size.x
-      value: 2.708601
+      value: 2.15
       objectReference: {fileID: 0}
     - target: {fileID: 3626916397498700004, guid: 41b6bfaf1faed4e90a7412e3ffb7735f, type: 3}
       propertyPath: m_Size.y

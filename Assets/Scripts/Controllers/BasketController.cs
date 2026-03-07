@@ -15,7 +15,9 @@ public class BasketController : MonoBehaviour
     public float acceleration = 50f;
     public float maxSpeed = 20;
 
-    private Vector3 basePosition;
+    public Vector3 basePosition;
+    private bool basePositionSet = false;
+
     public float minX = -1;
     public float maxX = 1;
 
@@ -26,18 +28,23 @@ public class BasketController : MonoBehaviour
     public void ReSet()
     {
         // transform.position = new Vector3(-0.41f, -2.4f, 0f);
+        if (!basePositionSet)
+        {
+            basePosition = transform.position;
+            basePositionSet = true;
+        }
+
         transform.position = basePosition;
     }
     private void Start()
     {
-        basePosition = transform.position;
     }
 
     void UpdateControls()
     {
         if (!GameManager.Instance.IsPlaying())
             return;
-        Vector3 pos = Camera.main.WorldToViewportPoint(transform.position);
+        // Vector3 pos = Camera.main.WorldToViewportPoint(transform.position);
 
         int sign = 0;
 
