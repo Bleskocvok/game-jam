@@ -248,6 +248,10 @@ MonoBehaviour:
   inactiveColor: {r: 0.4716981, g: 0.4716981, b: 0.4716981, a: 1}
   order: 000000000100000002000000
   current: 
+  wordHighlights:
+  - {fileID: 7186858872160187352}
+  - {fileID: 4878285048196961047}
+  - {fileID: 6753546283037291436}
 --- !u!1 &5900121978907153020
 GameObject:
   m_ObjectHideFlags: 0
@@ -470,6 +474,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3671692635996348766, guid: d3929063709cf42ea858ab57e1b3c9fe, type: 3}
   m_PrefabInstance: {fileID: 795094989907935975}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7186858872160187352 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7544766048493318463, guid: d3929063709cf42ea858ab57e1b3c9fe, type: 3}
+  m_PrefabInstance: {fileID: 795094989907935975}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2e8cd610c528460cab75273fb1b3817, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Highlight
 --- !u!1001 &3100520368163398184
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -620,6 +635,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3671692635996348766, guid: d3929063709cf42ea858ab57e1b3c9fe, type: 3}
   m_PrefabInstance: {fileID: 3100520368163398184}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &4878285048196961047 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7544766048493318463, guid: d3929063709cf42ea858ab57e1b3c9fe, type: 3}
+  m_PrefabInstance: {fileID: 3100520368163398184}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2e8cd610c528460cab75273fb1b3817, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Highlight
 --- !u!1001 &3822727255063773843
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -774,3 +800,14 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3671692635996348766, guid: d3929063709cf42ea858ab57e1b3c9fe, type: 3}
   m_PrefabInstance: {fileID: 3822727255063773843}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6753546283037291436 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7544766048493318463, guid: d3929063709cf42ea858ab57e1b3c9fe, type: 3}
+  m_PrefabInstance: {fileID: 3822727255063773843}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2e8cd610c528460cab75273fb1b3817, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Highlight
