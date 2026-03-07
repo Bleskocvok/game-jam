@@ -1,10 +1,11 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Highlight : MonoBehaviour
 {
     private TextMeshProUGUI text;
-
+    private Image frameImage;
     private CollectedWords collectedWords;
 
     public Word word;
@@ -18,6 +19,11 @@ public class Highlight : MonoBehaviour
         {
             collectedWords = GetComponentInParent<CollectedWords>();
         }
+
+        if (frameImage == null)
+        {
+            frameImage = GetComponentInParent<Image>();
+        }
     }
 
     // Update is called once per frame
@@ -27,23 +33,19 @@ public class Highlight : MonoBehaviour
     }
     public void MarkNext()
     {
-        if (text != null && collectedWords != null)
-        {
-            text.color = collectedWords.nextColor;
-        }
-        else
-        {
-            Debug.LogError($"Highlight on {gameObject.name} is missing Text or CollectedWords ref!");
-        }
+        text.color = collectedWords.nextColor;
+        if (frameImage != null) frameImage.enabled = true; 
     }
 
     public void MarkDone()
     {
         text.color = collectedWords.doneColor;
+        if (frameImage != null) frameImage.enabled = false; 
     }
 
     public void MarkInactive()
     {
         text.color = collectedWords.inactiveColor;
+        if (frameImage != null) frameImage.enabled = false; 
     }
 }
