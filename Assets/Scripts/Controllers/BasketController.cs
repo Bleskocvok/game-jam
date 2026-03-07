@@ -7,7 +7,7 @@ public class BasketController : MonoBehaviour
     public float speed = 10;
 
     [SerializeField] private GameObject kissPrefab;
-
+    [SerializeField] private ParticleSystem heartEffect;
     public void ReSet()
     {
         transform.position = new Vector3(-0.41f, -2.4f, 0f);
@@ -59,14 +59,19 @@ public class BasketController : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D other)
     {
-        if(other.gameObject.tag == "Kiss")
+        if (other.gameObject.CompareTag("Kiss"))
         {
             collectedKiss = true;
             Debug.Log("collected kiss");
         }
-        if (other.gameObject.tag == "Word")
+        if (other.gameObject.CompareTag("Word"))
         {
-            CollectWord(other.gameObject);
+            CollectWord(other.gameObject);            
+            if (heartEffect != null)
+            {                
+                heartEffect.Play();
+            }
+            Destroy(other.gameObject);
         }
     }
     void shootKiss()
