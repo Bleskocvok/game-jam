@@ -1,49 +1,46 @@
-using System.Collections;
 using UnityEngine;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 
 public class CollectedWords : MonoBehaviour
 {
+    [Header("Colors")]
     public Color doneColor;
     public Color nextColor;
     public Color inactiveColor;
 
+    [Header("Game Logic")]
     public Word[] order;
     public List<Word> current = new List<Word>();
+
+    [Header("References")]    
+    [SerializeField] private List<Highlight> wordHighlights = new List<Highlight>();
 
     void Start()
     {
         Reset();
     }
 
-    void Update()
-    {
-    }
-
-    List<Highlight> HighlightsOfChildren()
-    {
-        var list = new List<Highlight>();
-        foreach (Transform child in transform)
-        {
-            GameObject obj = child.gameObject;
-            var highlight = obj.GetComponent<Highlight>();
-            list.Add(highlight);
-        }
-        return list;
-    }
-
     public void Reset()
     {
         current.Clear();
-        var list = HighlightsOfChildren();
-        list[0].MarkNext();
-        for (int i = 1; i < list.Count; i++)
-            list[i].MarkInactive();
+
+        if (wordHighlights.Count == 0) return;
+
+        // Visual Reset
+        wordHighlights[0].MarkNext();
+        for (int i = 1; i < wordHighlights.Count; i++)
+        {
+            wordHighlights[i].MarkInactive();
+        }
     }
 
+<<<<<<< Updated upstream
     public void Collect(Word word, System.Action afterAction)
     {
+=======
+    public void Collect(Word word)
+    {        
+>>>>>>> Stashed changes
         if (current.Count >= order.Length)
             current.Clear();
 
@@ -60,11 +57,17 @@ public class CollectedWords : MonoBehaviour
             return;
         }
 
-        if (current.Count == order.Length - 1)
-            combo.Add(1);
+        // Add word to our collected list
+        current.Add(word);
 
+        // Update Score/Combo
+        if (current.Count == order.Length)
+        {
+            combo.Add(1);
+        }
         score.Add(combo.Value());
 
+<<<<<<< Updated upstream
         var list = HighlightsOfChildren();
         for (int i = 0; i < current.Count + 1; i++)
         {
@@ -84,5 +87,31 @@ public class CollectedWords : MonoBehaviour
         current.Add(word);
 
         afterAction();
+=======
+        // Update the visuals for all frames
+        UpdateAllVisuals();
+>>>>>>> Stashed changes
+    }
+
+    private void UpdateAllVisuals()
+    {
+        for (int i = 0; i < wordHighlights.Count; i++)
+        {
+            // Already collected
+            if (i < current.Count)
+            {
+                wordHighlights[i].MarkDone();
+            }
+            // The one to get next
+            else if (i == current.Count)
+            {
+                wordHighlights[i].MarkNext();
+            }
+            // Future words
+            else
+            {
+                wordHighlights[i].MarkInactive();
+            }
+        }
     }
 }
