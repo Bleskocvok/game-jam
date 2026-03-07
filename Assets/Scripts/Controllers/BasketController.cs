@@ -6,6 +6,8 @@ public class BasketController : MonoBehaviour
 
     public float speed = 10;
 
+    [SerializeField] private GameObject kissPrefab;
+
     public void Initialize()
     {
         
@@ -25,6 +27,11 @@ public class BasketController : MonoBehaviour
         {
             transform.position += 1.0 < pos.x ? Vector3.zero : Vector3.right * currentSpeed;
         }
+        if (Input.GetKey(KeyCode.Space))
+        {
+            shootKiss();
+        }
+
         // else if (Input.GetKey(KeyCode.W))
         // {
         //     transform.position += 1.0 < pos.y ? Vector3.zero : Vector3.up * currentSpeed;
@@ -49,5 +56,9 @@ public class BasketController : MonoBehaviour
         }
         Debug.Log("collided from basket regular enter");
 
+    }
+    void shootKiss()
+    {
+        Instantiate(kissPrefab, transform.position, Quaternion.identity);
     }
 }
