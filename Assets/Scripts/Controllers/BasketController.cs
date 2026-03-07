@@ -107,7 +107,7 @@ public class BasketController : MonoBehaviour
         }
         if (other.gameObject.CompareTag("Word"))
         {
-            CollectWord(other.gameObject);
+           CollectWord(other.gameObject);
 
             var score = FindFirstObjectByType<Score>().Value();
             wordController wcont = other.gameObject.GetComponent<wordController>();

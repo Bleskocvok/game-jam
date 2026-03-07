@@ -69,9 +69,12 @@ public class CollectedWords : MonoBehaviour
         for (int i = 0; i < current.Count + 1; i++)
         {
             list[i].MarkDone();
-        }
+        }        
 
-        list[current.Count + 1].MarkNext();
+        if (current.Count + 1 < list.Count)
+        {
+            list[current.Count + 1].MarkNext();
+        }
 
         for (int i = current.Count + 2; i < list.Count; i++)
         {
