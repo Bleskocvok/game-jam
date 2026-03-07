@@ -56,6 +56,22 @@ PrefabInstance:
       propertyPath: m_margin.z
       value: -0.60043365
       objectReference: {fileID: 0}
+    - target: {fileID: 5580778943445505820, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5580778943445505820, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5580778943445505820, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
+      propertyPath: m_fontColor.r
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5580778943445505820, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4278190080
+      objectReference: {fileID: 0}
     - target: {fileID: 5902851300033514243, guid: 42e34caa7e8618b4b93ee992686b7b61, type: 3}
       propertyPath: m_Name
       value: tak text
