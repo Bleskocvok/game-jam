@@ -137,8 +137,8 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 117
-      height: 10
+      width: 262
+      height: 28
     spriteID: 50403906c2e914bebbfa851c4eac9412
     spriteBone: []
     spriteOutline: []
@@ -169,8 +169,8 @@ ScriptedImporter:
       cellRect:
         x: 0
         y: 0
-        width: 117
-        height: 10
+        width: 262
+        height: 28
       spriteId: 50403906c2e914bebbfa851c4eac9412
     linkedCells: []
     tileCells: []
@@ -181,5 +181,5 @@ ScriptedImporter:
   generatePhysicsShape: 0
   secondarySpriteTextures: []
   spritePackingTag: 
-  canvasSize: {x: 117, y: 10}
-  previousTextureSize: {x: 128, y: 32}
+  canvasSize: {x: 262, y: 28}
+  previousTextureSize: {x: 512, y: 64}
