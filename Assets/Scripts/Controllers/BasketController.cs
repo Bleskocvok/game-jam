@@ -110,6 +110,7 @@ public class BasketController : MonoBehaviour
 
             if (heartEffect != null)
             {
+                heartEffect.transform.position = other.transform.position;
                 heartEffect.Play();
             }
             Destroy(other.gameObject);
