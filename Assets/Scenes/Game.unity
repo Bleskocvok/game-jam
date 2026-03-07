@@ -1324,6 +1324,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Timer
       objectReference: {fileID: 0}
+    - target: {fileID: 5231332482138999366, guid: 8d3a69d16f658e045812adc3eb4980de, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6588365961852000469, guid: cdb372a2e4586463eb374cefec5ac055, type: 3}
+    - target: {fileID: 6577134434939187046, guid: 8d3a69d16f658e045812adc3eb4980de, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 70
+      objectReference: {fileID: 0}
+    - target: {fileID: 6577134434939187046, guid: 8d3a69d16f658e045812adc3eb4980de, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 70
+      objectReference: {fileID: 0}
+    - target: {fileID: 6577134434939187046, guid: 8d3a69d16f658e045812adc3eb4980de, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 20.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6577134434939187046, guid: 8d3a69d16f658e045812adc3eb4980de, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 3.6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
