@@ -45,13 +45,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd654d2374eae8b40b103571e61e3b10, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  gameState: 0
   timer: {fileID: 0}
   endGamePopUp: {fileID: 0}
   wordSpawner: {fileID: 0}
   basketController: {fileID: 0}
   basketPref: {fileID: 4809641328752654681, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
   speed: 10
-  maxTime: 5
+  maxTime: 50
 --- !u!114 &421125147417619235
 MonoBehaviour:
   m_ObjectHideFlags: 0
