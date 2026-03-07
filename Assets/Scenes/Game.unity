@@ -830,6 +830,10 @@ PrefabInstance:
       propertyPath: container
       value: 
       objectReference: {fileID: 1510091597}
+    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
+      propertyPath: 'spawnList.Array.data[0]'
+      value: 
+      objectReference: {fileID: 7008276968634906630, guid: c55242c3abe6c4dc6a6ccabb0bc8277a, type: 3}
     - target: {fileID: 8766037720174642382, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: m_Name
       value: wordSpawner
