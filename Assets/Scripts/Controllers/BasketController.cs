@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class BasketController : MonoBehaviour
 {
+    private bool collectedKiss = false;
     public void Initialize()
     {
         
@@ -14,11 +15,12 @@ public class BasketController : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D other)
     {
-        Debug.Log(other.gameObject.name);
-    }
+        if(other.gameObject.tag == "Kiss")
+        {
+            collectedKiss = true;
+            Debug.Log("collected kiss");
+        }        
+        Debug.Log("collided from basket regular enter");
 
-    void OnTriggerEnter2D(Collider2D other)
-    {
-        Debug.Log(other.gameObject.name);
     }
 }
