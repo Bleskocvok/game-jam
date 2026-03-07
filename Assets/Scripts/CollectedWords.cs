@@ -42,7 +42,7 @@ public class CollectedWords : MonoBehaviour
             list[i].MarkInactive();
     }
 
-    public void Collect(Word word)
+    public void Collect(Word word, System.Action afterAction)
     {
         if (current.Count >= order.Length)
             current.Clear();
@@ -82,5 +82,7 @@ public class CollectedWords : MonoBehaviour
         }
 
         current.Add(word);
+
+        afterAction();
     }
 }

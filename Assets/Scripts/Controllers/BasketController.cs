@@ -95,7 +95,7 @@ public class BasketController : MonoBehaviour
         var word = obj.GetComponent<wordController>();
         var collected = FindFirstObjectByType<CollectedWords>();
 
-        collected.Collect(word.word);
+        collected.Collect(word.word, () => PlayHeartEffect(obj.transform));
     }
 
     void OnCollisionEnter2D(Collision2D other)
@@ -115,17 +115,22 @@ public class BasketController : MonoBehaviour
 
             CollectWord(other.gameObject);
 
-            if (heartEffect != null)
-            {
-                Vector3 spawnPosition = other.transform.position + new Vector3(0f, -2f, 0f);
-
-                ParticleSystem effect = Instantiate(heartEffect, spawnPosition, Quaternion.identity);
-                effect.Play();
-                Destroy(effect.gameObject, effect.main.duration + effect.main.startLifetime.constantMax);
-            }
             Destroy(other.gameObject);
         }
     }
+
+    public void PlayHeartEffect(Transform other)
+    {
+        if (heartEffect != null)
+        {
+            Vector3 spawnPosition = other.transform.position + new Vector3(0f, -2f, 0f);
+
+            ParticleSystem effect = Instantiate(heartEffect, spawnPosition, Quaternion.identity);
+            effect.Play();
+            Destroy(effect.gameObject, effect.main.duration + effect.main.startLifetime.constantMax);
+        }
+    }
+
     void shootKiss()
     {
         Instantiate(kissPrefab, transform.position, Quaternion.identity);
