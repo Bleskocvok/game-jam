@@ -80,7 +80,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -167049139195700526, guid: ab375d3faa27e4a11b59cf9488da9bd3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -105,6 +105,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasketRotation
   turningSpeed: 5
+  moveParticlesRight: {fileID: 0}
+  moveParticlesLeft: {fileID: 0}
 --- !u!1 &4809641328752654681
 GameObject:
   m_ObjectHideFlags: 0

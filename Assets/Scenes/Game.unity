@@ -389,11 +389,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       propertyPath: maxX
-      value: 6.07
+      value: 6.5
       objectReference: {fileID: 0}
     - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       propertyPath: minX
-      value: -5.61
+      value: -6.5
       objectReference: {fileID: 0}
     - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       propertyPath: heartEffect
