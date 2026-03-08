@@ -4,6 +4,8 @@ using UnityEngine;
 public class KissyController : MonoBehaviour
 {
     [SerializeField] private float speed = 5;
+    public float destroyYLimit = -6;
+
 
     [SerializeField] private Animator animator;
     [SerializeField] private Animator topAnimator;
@@ -34,6 +36,14 @@ public class KissyController : MonoBehaviour
     {
         if (other.gameObject.tag == "Player")
             animator.SetBool("plopped", true);
+    }
+
+    void Update()
+    {
+        if (transform.position.y < destroyYLimit)
+        {
+            Destroy(gameObject);
+        }
     }
 
     public void Disappear()

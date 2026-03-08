@@ -44,6 +44,7 @@ public class GameManager : MonoBehaviour
         timer.ResetTimer();
         endGamePopUp.SetActive(false);
         basketController.ReSet();
+        spawnerScript.ReSet();
 
         var combo = FindFirstObjectByType<Combo>();
         combo.Reset();
