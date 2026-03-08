@@ -2329,12 +2329,24 @@ PrefabInstance:
       objectReference: {fileID: 1619738406}
     - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
       propertyPath: relaxationTime
-      value: 10
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
       propertyPath: basketController
       value: 
       objectReference: {fileID: 1506911104}
+    - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
+      propertyPath: clampGravityNumber
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
+      propertyPath: gravityQuicknessCoefficient
+      value: 0.006
+      objectReference: {fileID: 0}
+    - target: {fileID: 3594086636964281482, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
+      propertyPath: quicknessSpawningCoefficient
+      value: 0.004
+      objectReference: {fileID: 0}
     - target: {fileID: 7642597976869937725, guid: 1ea96c3716ccd7c48b2807c889cfcc55, type: 3}
       propertyPath: m_Name
       value: GameManager

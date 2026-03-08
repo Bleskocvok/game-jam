@@ -63,7 +63,7 @@ public class GameManager : MonoBehaviour
     public void ResetGame()
     {
         gameTime = 0f;
-        wordController.globalGravityMultiplier = 1f;
+        wordController.globalGravityMultiplier = wordController.BEGIN_GRAVITY;
         Scene currentScene = SceneManager.GetActiveScene();
         SceneManager.LoadScene(currentScene.name);
     }
@@ -111,7 +111,7 @@ public class GameManager : MonoBehaviour
 
         if (speedScript != null)
         {
-            wordController.globalGravityMultiplier = 1f + (difficultySetHelper * gravityQuicknessCoefficient);
+            wordController.globalGravityMultiplier = wordController.BEGIN_GRAVITY + (difficultySetHelper * gravityQuicknessCoefficient);
             wordController.globalGravityMultiplier = Mathf.Min(wordController.globalGravityMultiplier, clampGravityNumber);
         }
     }

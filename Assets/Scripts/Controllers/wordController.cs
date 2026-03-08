@@ -9,7 +9,10 @@ public class wordController : MonoBehaviour
 {
     public float speed = 5f;
     private Rigidbody2D rb;
-    public static float globalGravityMultiplier = 1f;
+
+    public static float BEGIN_GRAVITY = 0.5f;
+
+    public static float globalGravityMultiplier = BEGIN_GRAVITY;
     public float destroyYLimit = -6;
     private float bottomScreenY;
 
