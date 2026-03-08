@@ -480,6 +480,22 @@ PrefabInstance:
       value: Main Menu
       objectReference: {fileID: 0}
     - target: {fileID: 3306520964719111310, guid: be59c30868f60564db8e1b7971f25640, type: 3}
+      propertyPath: m_text
+      value: '<b><u>Developers : </u></b>
+
+        Asya
+
+        Frantisek
+
+        Ivan
+
+
+        <b><u>Sources
+        Used: </u></b>
+
+        https://github.com/molarmanful/kirsch'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3306520964719111310, guid: be59c30868f60564db8e1b7971f25640, type: 3}
       propertyPath: m_fontSize
       value: 48
       objectReference: {fileID: 0}
@@ -487,6 +503,10 @@ PrefabInstance:
       propertyPath: m_margin.z
       value: -250.2351
       objectReference: {fileID: 0}
+    - target: {fileID: 3306520964719111310, guid: be59c30868f60564db8e1b7971f25640, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 10be8660a43314c7f991ef2e8e7250b2, type: 2}
     - target: {fileID: 3306520964719111310, guid: be59c30868f60564db8e1b7971f25640, type: 3}
       propertyPath: m_fontColor.b
       value: 0
@@ -506,6 +526,10 @@ PrefabInstance:
     - target: {fileID: 3306520964719111310, guid: be59c30868f60564db8e1b7971f25640, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
+      objectReference: {fileID: 0}
+    - target: {fileID: 3306520964719111310, guid: be59c30868f60564db8e1b7971f25640, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6920121945910352125, guid: be59c30868f60564db8e1b7971f25640, type: 3}
       propertyPath: m_AnchoredPosition.x
