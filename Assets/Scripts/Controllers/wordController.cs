@@ -8,6 +8,8 @@ public enum Word
 public class wordController : MonoBehaviour
 {
     public float speed = 5f;
+    private Rigidbody2D rb;
+    public static float globalGravityMultiplier = 1f;
     public float destroyYLimit = -6;
     private float bottomScreenY;
 
@@ -15,6 +17,10 @@ public class wordController : MonoBehaviour
 
     public Word word;
 
+    private void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
     void Start()
     {
         // Calculate the bottom of the screen in World Units
@@ -27,6 +33,10 @@ public class wordController : MonoBehaviour
     void Update()
     {
         // transform.Translate(Vector2.down * speed * Time.deltaTime);
+        if (rb != null)
+        {
+            rb.gravityScale = globalGravityMultiplier;
+        }
         if (transform.position.y < destroyYLimit)
         {
             Destroy(gameObject);
