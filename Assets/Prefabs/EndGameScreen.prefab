@@ -103,7 +103,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4144892015653585185, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
       propertyPath: m_text
-      value: Go Back
+      value: Menu
       objectReference: {fileID: 0}
     - target: {fileID: 4601922516650110402, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
@@ -245,7 +245,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4144892015653585185, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
       propertyPath: m_text
-      value: 'RePlay
+      value: 'Play again
 
 '
       objectReference: {fileID: 0}

@@ -80,7 +80,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -167049139195700526, guid: ab375d3faa27e4a11b59cf9488da9bd3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -105,6 +105,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasketRotation
   turningSpeed: 5
+  moveParticlesRight: {fileID: 0}
+  moveParticlesLeft: {fileID: 0}
 --- !u!1 &4809641328752654681
 GameObject:
   m_ObjectHideFlags: 0
@@ -119,7 +121,7 @@ GameObject:
   - component: {fileID: 4368132567516099146}
   m_Layer: 0
   m_Name: BasketPlayer
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -155,11 +157,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BasketController
   kissPrefab: {fileID: 519831328459804220, guid: ee630c82f1db8de4a9d7367a8059caa2, type: 3}
   heartEffect: {fileID: 0}
+  jumpscarePrefab: {fileID: 8289069182650583137, guid: 445227cc087fd417e928af263dc6e687, type: 3}
   acceleration: 50
   maxSpeed: 30
   basePosition: {x: 0, y: 0, z: 0}
-  minX: -4.69
-  maxX: 4.24
+  minX: -6.6
+  maxX: 7.4
+  startingSpeed: 0
 --- !u!61 &5208423354721167544
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -194,7 +198,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.005262971, y: 0.533653}
+  m_Offset: {x: -0.8228476, y: 0.45170468}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -204,7 +208,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 6.914489, y: 1.1047492}
+  m_Size: {x: 5.258268, y: 0.9408525}
   m_EdgeRadius: 0
 --- !u!50 &4368132567516099146
 Rigidbody2D:

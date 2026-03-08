@@ -26,11 +26,7 @@ public class GameManager : MonoBehaviour
 
     public void Start()
     {
-        ResetGame();
-    }
-
-    public void ResetGame()
-    {
+        // ResetGame();
         gameState = GameState.Playing;
 
         timer.ResetTimer();
@@ -41,6 +37,12 @@ public class GameManager : MonoBehaviour
         combo.Reset();
         var wordcombo= FindFirstObjectByType<CollectedWords>();
         wordcombo.Reset();
+    }
+
+    public void ResetGame()
+    {
+        Scene currentScene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(currentScene.name);
     }
 
     private void Awake()

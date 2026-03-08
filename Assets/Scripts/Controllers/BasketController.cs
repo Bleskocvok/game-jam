@@ -9,6 +9,8 @@ public class BasketController : MonoBehaviour
     [SerializeField] private ParticleSystem heartEffect;
     //[SerializeField] private float turningSpeed = 5f;
 
+    [SerializeField] private GameObject jumpscarePrefab;
+
     private float horizontalInput;
 
     [Header("Physics Tuning")]
@@ -24,6 +26,8 @@ public class BasketController : MonoBehaviour
     private int direction = 0;
 
     private float acceleratedSpeed = 0;
+
+    public float startingSpeed = 0;
 
     private GameObject kissyGuy;
 
@@ -66,7 +70,7 @@ public class BasketController : MonoBehaviour
 
         if (direction != sign)
         {
-            acceleratedSpeed = 0;
+            acceleratedSpeed = sign * startingSpeed;
         }
         direction = sign;
 
@@ -103,6 +107,9 @@ public class BasketController : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Kiss"))
         {
+            if (kissyGuy != null)
+                Destroy(kissyGuy);
+
             collectedKissy = true;
             kissyGuy = other.gameObject;
             kissyGuy.transform.SetParent(transform, true);
@@ -111,6 +118,8 @@ public class BasketController : MonoBehaviour
         if (other.gameObject.CompareTag("Face"))
         {
             Destroy(other.gameObject);
+            if (jumpscarePrefab != null)
+                Instantiate(jumpscarePrefab, Vector3.zero, Quaternion.identity);
             Debug.Log("collected face");
         }
         if (other.gameObject.CompareTag("Word"))
@@ -142,6 +151,8 @@ public class BasketController : MonoBehaviour
     void shootKiss()
     {
         Utility.Instance.CreateObject(kissPrefab, transform.parent, kissyGuy.transform.position);
+        var kissy_controller = kissyGuy.GetComponent<KissyController>();
+        kissy_controller.Kiss();
 
         Utility.Instance.DoActionAfter(2f, delegate
         {
