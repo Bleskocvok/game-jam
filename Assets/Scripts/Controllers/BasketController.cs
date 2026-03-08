@@ -101,8 +101,14 @@ public class BasketController : MonoBehaviour
     {
         var word = obj.GetComponent<wordController>();
         var collected = FindFirstObjectByType<CollectedWords>();
+        var combo = FindFirstObjectByType<Combo>().Value();
 
-        collected.Collect(word.word, () => PlayHeartEffect(obj.transform));
+        collected.Collect(word.word, delegate {
+            PlayHeartEffect(obj.transform);
+            int maxLengthSound = word.soundEffects.Length;
+            int clipNo = combo < maxLengthSound ? combo : maxLengthSound;
+            AudioManager.Instance.PlayOneShotAudioClip(word.soundEffects[clipNo - 1]);
+        });
     }
 
     void OnCollisionEnter2D(Collision2D other)
@@ -126,11 +132,11 @@ public class BasketController : MonoBehaviour
         }
         if (other.gameObject.CompareTag("Word"))
         {            
-            var combo = FindFirstObjectByType<Combo>().Value();
+            /*var combo = FindFirstObjectByType<Combo>().Value();
             wordController wcont = other.gameObject.GetComponent<wordController>();
             int maxLengthSound = wcont.soundEffects.Length;
             int clipNo = combo < maxLengthSound ? combo : maxLengthSound; 
-            AudioManager.Instance.PlayOneShotAudioClip(wcont.soundEffects[clipNo - 1]);
+            AudioManager.Instance.PlayOneShotAudioClip(wcont.soundEffects[clipNo - 1]);*/
 
             CollectWord(other.gameObject);
 
