@@ -87,15 +87,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1236053974457199318, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
       propertyPath: m_Color.b
-      value: 0.1364375
+      value: 0.8392157
       objectReference: {fileID: 0}
     - target: {fileID: 1236053974457199318, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
       propertyPath: m_Color.g
-      value: 0.17930707
+      value: 0.68235296
       objectReference: {fileID: 0}
     - target: {fileID: 1236053974457199318, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
       propertyPath: m_Color.r
-      value: 0.8668622
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4116953215660142591, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
       propertyPath: m_Name
@@ -239,6 +239,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3556662568963134605}
     m_Modifications:
+    - target: {fileID: 1236053974457199318, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
+      propertyPath: m_Color.b
+      value: 0.70980394
+      objectReference: {fileID: 0}
+    - target: {fileID: 1236053974457199318, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
+      propertyPath: m_Color.g
+      value: 0.42745098
+      objectReference: {fileID: 0}
+    - target: {fileID: 1236053974457199318, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4116953215660142591, guid: dda8460741656d7d7a49ed23c24c0e8d, type: 3}
       propertyPath: m_Name
       value: RePlayButton

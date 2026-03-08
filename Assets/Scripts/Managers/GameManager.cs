@@ -21,6 +21,13 @@ public class GameManager : MonoBehaviour
     public int maxTime;
     public int bonusTime;
 
+    [Header("Difficulty settings")]
+    [SerializeField] private float gameTime = 0f;
+    [SerializeField] private wordSpawnerScript spawnerScript;
+    [SerializeField] private wordController speedScript;
+    [SerializeField] private float quicknessSpawningCoefficient = 0.01f;
+    [SerializeField] private float gravityQuicknessCoefficient = 0.05f;
+    [SerializeField] private float clampGravityNumber = 4f;
     public AudioClip[] youLostSounds;
    // private BasketController basket;
 
@@ -38,9 +45,18 @@ public class GameManager : MonoBehaviour
         var wordcombo= FindFirstObjectByType<CollectedWords>();
         wordcombo.Reset();
     }
+    private void Update()
+    {
+        if (GameManager.Instance.IsPlaying())
+        {
+            gameTime += Time.deltaTime;
+            ScaleDifficulty();
+        }
+    }
 
     public void ResetGame()
     {
+        gameTime = 0f;
         Scene currentScene = SceneManager.GetActiveScene();
         SceneManager.LoadScene(currentScene.name);
     }
@@ -76,5 +92,19 @@ public class GameManager : MonoBehaviour
     {
         Playing,
         Paused,
+    }
+
+    void ScaleDifficulty()
+    {
+        if (spawnerScript != null)
+        {
+            spawnerScript.wordSpawnRate = Mathf.Max(0.5f, 1.0f - (gameTime * quicknessSpawningCoefficient));
+        }
+
+        if (speedScript != null)
+        {
+            wordController.globalGravityMultiplier = 1f + (gameTime * gravityQuicknessCoefficient);
+            wordController.globalGravityMultiplier = Mathf.Min(wordController.globalGravityMultiplier, clampGravityNumber);
+        }
     }
 }
