@@ -1130,11 +1130,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: xMaxRange
-      value: 5
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: xMinRange
-      value: -5
+      value: -8
       objectReference: {fileID: 0}
     - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: wordSpawnRate

@@ -49,9 +49,10 @@ MonoBehaviour:
   - {fileID: 9199943251009325613, guid: ea11a7aa5370d334085fd570671f7d6d, type: 3}
   - {fileID: 3429144506413808879, guid: 57f5e16c0b8da4141a88e18405cec270, type: 3}
   wordSpawnRate: 2
-  faceSpawnRate: 10
-  xMinRange: -6.5
-  xMaxRange: 6.5
+  faceSpawnRateMin: 8
+  faceSpawnRateMax: 15
+  xMinRange: -31.2
+  xMaxRange: 29.8
   kissPrefab: {fileID: 519831328459804220, guid: ee630c82f1db8de4a9d7367a8059caa2, type: 3}
   kissyPrefab: {fileID: 519831328459804220, guid: fcc0507f95dc0514eb376ce2a2989dd2, type: 3}
   facePrefab: {fileID: 3576916456495000505, guid: 6f8a4523e3a0f8e4d8856f4b43af2133, type: 3}
