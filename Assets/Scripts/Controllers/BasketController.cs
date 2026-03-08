@@ -132,12 +132,6 @@ public class BasketController : MonoBehaviour
         }
         if (other.gameObject.CompareTag("Word"))
         {            
-            /*var combo = FindFirstObjectByType<Combo>().Value();
-            wordController wcont = other.gameObject.GetComponent<wordController>();
-            int maxLengthSound = wcont.soundEffects.Length;
-            int clipNo = combo < maxLengthSound ? combo : maxLengthSound; 
-            AudioManager.Instance.PlayOneShotAudioClip(wcont.soundEffects[clipNo - 1]);*/
-
             CollectWord(other.gameObject);
 
             Destroy(other.gameObject);

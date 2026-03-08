@@ -6,6 +6,7 @@ public class KissyController : MonoBehaviour
     [SerializeField] private float speed = 5;
 
     [SerializeField] private Animator animator;
+    [SerializeField] private Animator topAnimator;
 
     public AudioClip kissSound;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -18,7 +19,7 @@ public class KissyController : MonoBehaviour
     {
         AudioManager.Instance.PlayOneShotAudioClip(kissSound);
         animator.SetBool("kissed", true);
-        Utility.Instance.DoActionAfter(0.6f, () => Destroy(gameObject));
+        Disappear();
     }
 
     // Update is called once per frame
@@ -33,5 +34,14 @@ public class KissyController : MonoBehaviour
     {
         if (other.gameObject.tag == "Player")
             animator.SetBool("plopped", true);
+    }
+
+    public void Disappear()
+    {
+        topAnimator.SetTrigger("disappear");
+
+        Utility.Instance.DoActionAfter(0.6f, delegate {
+            Destroy(gameObject);
+        });
     }
 }

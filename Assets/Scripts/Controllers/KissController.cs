@@ -17,11 +17,12 @@ public class KissController : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D other)
     {
-        if(other.gameObject.tag == "Face")
+        if (other.gameObject.tag == "Face")
         {
             GameManager.Instance.timer.ChangeTime(GameManager.Instance.bonusTime);
             GameManager.Instance.timer.PlayPopAnim();
-            Destroy(other.gameObject);
+
+            other.gameObject.GetComponent<FaceController>().Disappear();
             Destroy(gameObject);
         }
     }

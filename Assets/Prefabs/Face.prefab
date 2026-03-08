@@ -103,6 +103,7 @@ GameObject:
   - component: {fileID: 6896182906339038482}
   - component: {fileID: 752541897968883083}
   - component: {fileID: 1107413386778350030}
+  - component: {fileID: 7807037358476443262}
   m_Layer: 0
   m_Name: Face
   m_TagString: Face
@@ -203,3 +204,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FaceController
   speed: 5
   destroyYLimit: -6
+  animator: {fileID: 7807037358476443262}
+--- !u!95 &7807037358476443262
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3576916456495000505}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 26b33c84d5d4a7d419049ffbb062207a, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
