@@ -25,6 +25,8 @@ public class BasketController : MonoBehaviour
 
     private float acceleratedSpeed = 0;
 
+    public float startingSpeed = 0;
+
     private GameObject kissyGuy;
 
     public void ReSet()
@@ -66,7 +68,7 @@ public class BasketController : MonoBehaviour
 
         if (direction != sign)
         {
-            acceleratedSpeed = 0;
+            acceleratedSpeed = sign * startingSpeed;
         }
         direction = sign;
 
