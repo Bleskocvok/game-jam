@@ -48,10 +48,13 @@ public class KissyController : MonoBehaviour
 
     public void Disappear()
     {
-        topAnimator.SetTrigger("disappear");
+        Utility.Instance.DoActionAfter(0.6f, delegate
+        {
+            topAnimator.SetTrigger("disappear");
 
-        Utility.Instance.DoActionAfter(0.6f, delegate {
-            Destroy(gameObject);
+            Utility.Instance.DoActionAfter(0.3f, delegate {
+                Destroy(gameObject);
+            });
         });
     }
 }
