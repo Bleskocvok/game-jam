@@ -105,6 +105,9 @@ public class BasketController : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Kiss"))
         {
+            if (kissyGuy != null)
+                Destroy(kissyGuy);
+
             collectedKissy = true;
             kissyGuy = other.gameObject;
             kissyGuy.transform.SetParent(transform, true);
