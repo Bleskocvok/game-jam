@@ -7,6 +7,7 @@ public class BasketController : MonoBehaviour
 
     [SerializeField] private GameObject kissPrefab;
     [SerializeField] private ParticleSystem heartEffect;
+    [SerializeField] private ParticleSystem particleOnKiss;
     //[SerializeField] private float turningSpeed = 5f;
 
     [SerializeField] private GameObject jumpscarePrefab;
@@ -31,6 +32,7 @@ public class BasketController : MonoBehaviour
 
     private GameObject kissyGuy;
 
+    
     public void ReSet()
     {
         // transform.position = new Vector3(-0.41f, -2.4f, 0f);
@@ -137,7 +139,7 @@ public class BasketController : MonoBehaviour
     }
 
     public void PlayHeartEffect(Transform other)
-    {
+    {        
         if (heartEffect != null)
         {
             Vector3 spawnPosition = other.transform.position + new Vector3(0f, -2f, 0f);
@@ -150,6 +152,12 @@ public class BasketController : MonoBehaviour
 
     void shootKiss()
     {
+        if(particleOnKiss != null)
+        {
+            ParticleSystem effect = Instantiate(particleOnKiss, transform.position, Quaternion.identity);
+            effect.Play();
+            Destroy(effect.gameObject, effect.main.duration + effect.main.startLifetime.constantMax);
+        }
         Utility.Instance.CreateObject(kissPrefab, transform.parent, kissyGuy.transform.position);
         var kissy_controller = kissyGuy.GetComponent<KissyController>();
         kissy_controller.Kiss();
