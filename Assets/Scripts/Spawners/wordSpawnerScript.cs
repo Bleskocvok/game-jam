@@ -6,8 +6,8 @@ public class wordSpawnerScript : MonoBehaviour
     public GameObject[] spawnList;
 
     public float wordSpawnRate = 2.0f;
-    public int faceSpawnRateMin = 6;
-    public int faceSpawnRateMax = 12;
+    public int faceSpawnRateMin = 8;
+    public int faceSpawnRateMax = 15;
 
 
     [SerializeField] private float xMinRange;

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 255621653665458554}
   - component: {fileID: 1268495259327647333}
   - component: {fileID: 5847667888926658257}
+  - component: {fileID: 1224269170157641164}
   m_Layer: 0
   m_Name: Jumpscare
   m_TagString: Untagged
@@ -107,3 +108,25 @@ MonoBehaviour:
   growSpeed: 11.62
   fadeSpeed: 0.26
   movementDown: 0
+--- !u!95 &1224269170157641164
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8289069182650583137}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b3b5cc67718527f45909c5c09e65310d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
