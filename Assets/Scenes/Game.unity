@@ -1809,6 +1809,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 880022689}
     m_Modifications:
     - target: {fileID: 318880298527643505, guid: 8d3a69d16f658e045812adc3eb4980de, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 1808684768}
+    - target: {fileID: 318880298527643505, guid: 8d3a69d16f658e045812adc3eb4980de, type: 3}
       propertyPath: timerAudio
       value: 
       objectReference: {fileID: 8300000, guid: 0f7276f127093124a94f1b041bee1c7f, type: 3}
@@ -1937,6 +1941,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5166c1a1b7da69945a92f16487390f4a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+--- !u!95 &1808684768 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 2615655882423931474, guid: 8d3a69d16f658e045812adc3eb4980de, type: 3}
+  m_PrefabInstance: {fileID: 1808684765}
+  m_PrefabAsset: {fileID: 0}
 --- !u!198 &1971424469 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 4420517372913004559, guid: 16a76ebfe6885c84eb3fa2b27fcfd527, type: 3}

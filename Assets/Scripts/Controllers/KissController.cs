@@ -20,6 +20,7 @@ public class KissController : MonoBehaviour
         if(other.gameObject.tag == "Face")
         {
             GameManager.Instance.timer.ChangeTime(GameManager.Instance.bonusTime);
+            GameManager.Instance.timer.PlayPopAnim();
             Destroy(other.gameObject);
             Destroy(gameObject);
         }

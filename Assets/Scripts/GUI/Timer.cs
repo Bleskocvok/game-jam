@@ -8,6 +8,7 @@ public class Timer : MonoBehaviour
     public TextMeshProUGUI timerText;
     public Image timerImage;
     public AudioClip timerAudio;
+    public Animator animator;
 
     private int value;
 
@@ -54,5 +55,10 @@ public class Timer : MonoBehaviour
     {
         timerText.text = value + "";
         timerImage.fillAmount = value * 1.0f / GameManager.Instance.maxTime; 
+    }
+
+    public void PlayPopAnim()
+    {
+        animator.SetTrigger("pop");
     }
 }
