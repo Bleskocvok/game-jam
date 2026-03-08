@@ -157,6 +157,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BasketController
   kissPrefab: {fileID: 519831328459804220, guid: ee630c82f1db8de4a9d7367a8059caa2, type: 3}
   heartEffect: {fileID: 0}
+  jumpscarePrefab: {fileID: 8289069182650583137, guid: 445227cc087fd417e928af263dc6e687, type: 3}
   acceleration: 50
   maxSpeed: 30
   basePosition: {x: 0, y: 0, z: 0}

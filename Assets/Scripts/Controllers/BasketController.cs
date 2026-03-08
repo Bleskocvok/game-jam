@@ -9,6 +9,8 @@ public class BasketController : MonoBehaviour
     [SerializeField] private ParticleSystem heartEffect;
     //[SerializeField] private float turningSpeed = 5f;
 
+    [SerializeField] private GameObject jumpscarePrefab;
+
     private float horizontalInput;
 
     [Header("Physics Tuning")]
@@ -116,6 +118,8 @@ public class BasketController : MonoBehaviour
         if (other.gameObject.CompareTag("Face"))
         {
             Destroy(other.gameObject);
+            if (jumpscarePrefab != null)
+                Instantiate(jumpscarePrefab, Vector3.zero, Quaternion.identity);
             Debug.Log("collected face");
         }
         if (other.gameObject.CompareTag("Word"))
