@@ -160,8 +160,8 @@ MonoBehaviour:
   acceleration: 50
   maxSpeed: 30
   basePosition: {x: 0, y: 0, z: 0}
-  minX: -4.69
-  maxX: 4.24
+  minX: -6.6
+  maxX: 7.4
 --- !u!61 &5208423354721167544
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -196,7 +196,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.005262971, y: 0.533653}
+  m_Offset: {x: -0.8228476, y: 0.45170468}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -206,7 +206,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 6.914489, y: 1.1047492}
+  m_Size: {x: 5.258268, y: 0.9408525}
   m_EdgeRadius: 0
 --- !u!50 &4368132567516099146
 Rigidbody2D:

@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: basket
     originalName: 
-    pivot: {x: 0.5, y: 0}
+    pivot: {x: 0.6571429, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -137,7 +137,7 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 46
+      width: 35
       height: 12
     spriteID: 0da9cd5c9668e4bd89192047c9a49d49
     spriteBone: []
@@ -169,7 +169,7 @@ ScriptedImporter:
       cellRect:
         x: 0
         y: 0
-        width: 46
+        width: 35
         height: 12
       spriteId: 0da9cd5c9668e4bd89192047c9a49d49
     linkedCells: []
