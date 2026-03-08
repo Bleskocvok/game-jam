@@ -14,8 +14,8 @@ public class KissyController : MonoBehaviour
 
     public void Kiss()
     {
-
         animator.SetBool("kissed", true);
+        Utility.Instance.DoActionAfter(0.6f, () => Destroy(gameObject));
     }
 
     // Update is called once per frame

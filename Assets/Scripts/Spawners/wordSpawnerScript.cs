@@ -68,18 +68,6 @@ public class wordSpawnerScript : MonoBehaviour
         Utility.Instance.CreateObject(kissyPrefab, transform, new Vector2(spawnPosXcoord, 5.0f));
     }
 
-    void SpawnKissAndFace()
-    {
-        float spawnPosXcoord = Random.Range(xMinRange, xMaxRange);
-        Instantiate(facePrefab, new Vector2(spawnPosXcoord, 5.0f), Quaternion.identity);
-        float faceX = spawnPosXcoord;
-        float kissX;
-        do
-        {
-            kissX = Random.Range(xMinRange, xMaxRange);
-        } while (Mathf.Abs(kissX - faceX) < minDistaceToSpawn);
-        Instantiate(kissPrefab, new Vector2(kissX, 5.0f), Quaternion.identity);
-    }
 
     public void ReSet()
     {
