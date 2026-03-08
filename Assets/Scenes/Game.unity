@@ -403,6 +403,10 @@ PrefabInstance:
       propertyPath: startingSpeed
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -5272719684189504841, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
+      propertyPath: particleOnKiss
+      value: 
+      objectReference: {fileID: 8950890186655525305, guid: 7eda6fdb24d7ca645b4164f4e98dca40, type: 3}
     - target: {fileID: 1342807470472142991, guid: cf4ca93b413ff4b4c9a3d0877f47a4b1, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.4
@@ -1111,6 +1115,14 @@ PrefabInstance:
     - target: {fileID: 938753256542655986, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
+      propertyPath: xMaxRange
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
+      propertyPath: xMinRange
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 3735439608617064712, guid: f06eb9ae86576d44cb5db2d0c4743d6c, type: 3}
       propertyPath: wordSpawnRate
