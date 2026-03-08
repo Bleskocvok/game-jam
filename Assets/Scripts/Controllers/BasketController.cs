@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class BasketController : MonoBehaviour
 {
-    private bool collectedKissy = false;
+    private int collectedKissy = 0;
 
     [SerializeField] private GameObject kissPrefab;
     [SerializeField] private ParticleSystem heartEffect;
@@ -64,10 +64,10 @@ public class BasketController : MonoBehaviour
         {
             sign++;
         }
-        if (collectedKissy && Input.GetKey(KeyCode.Space))
+        if (collectedKissy > 0 && Input.GetKey(KeyCode.Space))
         {
             shootKiss();
-            collectedKissy = false;            
+            collectedKissy--;
         }
 
         if (direction != sign)
@@ -112,7 +112,7 @@ public class BasketController : MonoBehaviour
             if (kissyGuy != null)
                 Destroy(kissyGuy);
 
-            collectedKissy = true;
+            collectedKissy++;
             kissyGuy = other.gameObject;
             kissyGuy.transform.SetParent(transform, true);
             kissyGuy.GetComponent<Rigidbody2D>().simulated = false;
