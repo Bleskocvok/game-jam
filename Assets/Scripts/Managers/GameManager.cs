@@ -28,6 +28,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] private float quicknessSpawningCoefficient = 0.01f;
     [SerializeField] private float gravityQuicknessCoefficient = 0.05f;
     [SerializeField] private float clampGravityNumber = 4f;
+    [SerializeField] private float relaxationTime = 20f;
+    private float difficultySetHelper;
+
     public AudioClip[] youLostSounds;
    // private BasketController basket;
 
@@ -50,13 +53,15 @@ public class GameManager : MonoBehaviour
         if (GameManager.Instance.IsPlaying())
         {
             gameTime += Time.deltaTime;
-            ScaleDifficulty();
+            if(gameTime > relaxationTime)
+                ScaleDifficulty();
         }
     }
 
     public void ResetGame()
     {
         gameTime = 0f;
+        wordController.globalGravityMultiplier = 1f;
         Scene currentScene = SceneManager.GetActiveScene();
         SceneManager.LoadScene(currentScene.name);
     }
@@ -96,14 +101,15 @@ public class GameManager : MonoBehaviour
 
     void ScaleDifficulty()
     {
+        difficultySetHelper = gameTime - relaxationTime;
         if (spawnerScript != null)
         {
-            spawnerScript.wordSpawnRate = Mathf.Max(0.5f, 1.0f - (gameTime * quicknessSpawningCoefficient));
+            spawnerScript.wordSpawnRate = Mathf.Max(0.5f, 1.0f - (difficultySetHelper * quicknessSpawningCoefficient));
         }
 
         if (speedScript != null)
         {
-            wordController.globalGravityMultiplier = 1f + (gameTime * gravityQuicknessCoefficient);
+            wordController.globalGravityMultiplier = 1f + (difficultySetHelper * gravityQuicknessCoefficient);
             wordController.globalGravityMultiplier = Mathf.Min(wordController.globalGravityMultiplier, clampGravityNumber);
         }
     }
