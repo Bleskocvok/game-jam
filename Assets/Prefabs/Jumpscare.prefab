@@ -105,9 +105,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78bfdfa7cf7f647c686c25cc5dfc981e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  growSpeed: 11.62
-  fadeSpeed: 0.26
-  movementDown: 0
+  evilSound: {fileID: 8300000, guid: 4a72864c6f9d3d74cbffa2c508b5e7d3, type: 3}
 --- !u!95 &1224269170157641164
 Animator:
   serializedVersion: 7

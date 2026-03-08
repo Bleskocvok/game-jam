@@ -112,6 +112,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::KissyController
   speed: 5
   animator: {fileID: 5961714539700660023}
+  kissSound: {fileID: 8300000, guid: 8de1bae30976caa469947fa4b2935c49, type: 3}
 --- !u!1 &6229158696345070364
 GameObject:
   m_ObjectHideFlags: 0
