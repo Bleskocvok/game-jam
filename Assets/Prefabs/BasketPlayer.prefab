@@ -121,7 +121,7 @@ GameObject:
   - component: {fileID: 4368132567516099146}
   m_Layer: 0
   m_Name: BasketPlayer
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -162,6 +162,7 @@ MonoBehaviour:
   basePosition: {x: 0, y: 0, z: 0}
   minX: -6.6
   maxX: 7.4
+  startingSpeed: 0
 --- !u!61 &5208423354721167544
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -144,6 +144,8 @@ public class BasketController : MonoBehaviour
     void shootKiss()
     {
         Utility.Instance.CreateObject(kissPrefab, transform.parent, kissyGuy.transform.position);
+        var kissy_controller = kissyGuy.GetComponent<KissyController>();
+        kissy_controller.Kiss();
 
         Utility.Instance.DoActionAfter(2f, delegate
         {
