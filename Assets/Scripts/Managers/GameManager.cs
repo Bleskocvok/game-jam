@@ -36,6 +36,8 @@ public class GameManager : MonoBehaviour
 
     public void Start()
     {
+        gameTime = 0f;
+        wordController.globalGravityMultiplier = 1f;
         // ResetGame();
         gameState = GameState.Playing;
 
